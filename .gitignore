@@ -1,0 +1,25 @@
+# Binaries and object files
+*.o
+*.a
+*.so
+bin/*
+!bin/.gitkeep
+
+# Testing and sanitizers
+*.gcda
+*.gcno
+*.gcov
+
+# Databases and runtime data
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/books/*
+!data/books/.gitkeep
+data/media/*
+!data/media/.gitkeep
+*.tmp*
+
+# Local environment secrets (keep .env.example tracked)
+.env
+config/google_service_account.json

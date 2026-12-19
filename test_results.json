@@ -1,0 +1,929 @@
+{
+  "timestamp": 1794762728,
+  "total": 92,
+  "passed": 92,
+  "failed": 0,
+  "pass_rate": 100.00,
+  "test_cases": [
+    {
+      "id": "T1_IG_01",
+      "name": "Instagram Webhook GET Verification Challenge",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_IG_02",
+      "name": "Instagram Webhook HMAC-SHA256 Signature Verification",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.06,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_IG_03",
+      "name": "Contextual Auto-Reply FSM Greeting Intent",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_IG_04",
+      "name": "Contextual Auto-Reply FSM FAQ Intent",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_IG_05",
+      "name": "24-Hour Policy Window Enforcement Invariant",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.34,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_IG_06",
+      "name": "Webhook Message Deduplication Ring Buffer",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.01,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_IG_07",
+      "name": "Webhook Ingress Echo Suppression",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_IG_08",
+      "name": "Meta Graph API Business Account Lookup",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.12,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_KB_01",
+      "name": "Structured Movie Knowledge Extraction",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_KB_02",
+      "name": "Structured Recipe Knowledge Extraction",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_KB_03",
+      "name": "Structured Quote Knowledge Extraction",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_KB_04",
+      "name": "Structured Book Recommendation Extraction",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_KB_05",
+      "name": "Knowledge Base SQLite WAL Persistence",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 1.09,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_KB_06",
+      "name": "Multi-Entity Parsing Isolation",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_BK_01",
+      "name": "Project Gutenberg Catalog Search API",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.15,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_BK_02",
+      "name": "EPUB Binary HTTP Streaming Download",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.11,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_BK_03",
+      "name": "EPUB Magic Bytes (PK\x03\x04) Validation",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_BK_04",
+      "name": "PDF Format Header (%PDF-) Validation",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_BK_05",
+      "name": "Corrupted Book Download Stream Rejection",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.10,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_BK_06",
+      "name": "Repository Fallback Priority Hierarchy",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_GP_01",
+      "name": "RFC 7523 RS256 JWT Assertion Generation",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 25.33,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_GP_02",
+      "name": "Google Cloud OAuth2 Token Exchange",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.20,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_GP_03",
+      "name": "Google Play Books Multipart Volume Upload",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.09,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_GP_04",
+      "name": "Database Volume Status Update and Tracking",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.73,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_GP_05",
+      "name": "Book Ingestion Chat Assistant Alert Dispatch",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_AI_01",
+      "name": "AI Concept & Caption Prompt Synthesis",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_AI_02",
+      "name": "AI Output JSON Schema Parsing",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_AI_03",
+      "name": "Feed Post 1:1 Aspect Ratio Specification",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_AI_04",
+      "name": "Story 9:16 Aspect Ratio and Safe Margins",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_AI_05",
+      "name": "Procedural Canvas Media Generation",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_AI_06",
+      "name": "Atomic Media Persistence & Rename",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.02,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_CH_01",
+      "name": "Chat Server Static HTML Web UI Delivery",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_CH_02",
+      "name": "User Registration with Salted Hash",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.56,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_CH_03",
+      "name": "Cryptographic Session Minting & Token Lookup",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.71,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_CH_04",
+      "name": "Public Family Channel Messaging",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.58,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_CH_05",
+      "name": "Private 1-on-1 Direct Messaging",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.55,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_CH_06",
+      "name": "Server-Sent Events Real-Time Push Wire Format",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_RB_01",
+      "name": "Owner Administrative Capabilities Privileges",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_RB_02",
+      "name": "Family Member Standard Capabilities Boundaries",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_RB_03",
+      "name": "Non-Owner /approve Action Blocked (403)",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_RB_04",
+      "name": "Non-Owner /reject Action Blocked (403)",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_RB_05",
+      "name": "Non-Owner Task Creation Blocked (403)",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_GT_01",
+      "name": "Draft Initial State Invariant (PENDING_APPROVAL)",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.54,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_GT_02",
+      "name": "Zero-Auto-Publish Rule in Pending State",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_GT_03",
+      "name": "Owner Draft Preview Delivery Payload",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_GT_04",
+      "name": "Owner Explicit Approval State Transition",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.58,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_GT_05",
+      "name": "Owner Explicit Rejection State Transition",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.53,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T1_GT_06",
+      "name": "Instagram Graph API Media Publish Execution",
+      "tier": 1,
+      "status": "PASSED",
+      "duration_ms": 0.13,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_WH_01",
+      "name": "Webhook Ingress Empty Payload (400)",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_WH_02",
+      "name": "Webhook Ingress Oversized Payload (413)",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_WH_03",
+      "name": "Webhook HMAC-SHA256 Signature Mismatch (403)",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.01,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_WH_04",
+      "name": "Webhook Missing Signature Header (403)",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_WH_05",
+      "name": "Webhook Malformed JSON Parsing Safety",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_WH_06",
+      "name": "Webhook Ingress Replay Drift Rejection",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_RT_01",
+      "name": "Instagram 24-Hour Policy Window Expiration Block",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.09,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_RT_02",
+      "name": "Instagram 24-Hour Boundary Value Analysis (86399 vs 86401)",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_RT_03",
+      "name": "Per-User Rapid DM Throttling (<30s interval)",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_RT_04",
+      "name": "Graph API 429 / Code 4 Rate Limit Backoff",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_RT_05",
+      "name": "Invalid Recipient IGSID Parameter Handling",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_RB_01",
+      "name": "Non-Owner Slash Command /approve Block & Audit Log",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.58,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_RB_02",
+      "name": "Non-Owner Slash Command /reject Block",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_RB_03",
+      "name": "Non-Owner Slash Command /task Block",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_RB_04",
+      "name": "Slash Command Metacharacter Injection Guard",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_RB_05",
+      "name": "Expired Session Bearer Token Handling (401)",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_RB_06",
+      "name": "Tampered Cryptographic Session Token (401)",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_BK_01",
+      "name": "Truncated EPUB File Magic Bytes Check",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_BK_02",
+      "name": "0-Byte Book Repository Response Rejection",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_BK_03",
+      "name": "Oversized EPUB Payload Ceiling (50MB Limit)",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_BK_04",
+      "name": "Repository HTTP 404 Endpoint Graceful Handling",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.10,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_BK_05",
+      "name": "HTTP Redirect Loop Detection (>5 Hops)",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_CR_01",
+      "name": "Crash Recovery Invariant in PENDING_APPROVAL State",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.57,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_CR_02",
+      "name": "Atomic Write-Rename Power Failure Sibling Safety",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.02,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_CR_03",
+      "name": "Concurrent Double-Click Approval Race Condition Guard",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.53,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_CR_04",
+      "name": "Approval State Machine Conflict on PUBLISHED Draft",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.51,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_CR_05",
+      "name": "Approval State Machine Conflict on REJECTED Draft",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.54,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T2_CR_06",
+      "name": "Crash Recovery of Interrupted In-Flight Publishing",
+      "tier": 2,
+      "status": "PASSED",
+      "duration_ms": 0.53,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T3_CM_01",
+      "name": "DM Book Rec -> Gutenberg -> Play Books -> Chat Alert Pipeline",
+      "tier": 3,
+      "status": "PASSED",
+      "duration_ms": 0.84,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T3_CM_02",
+      "name": "DM Quote -> AI 1:1 Feed Post -> Preview -> Approval -> Instagram Publish",
+      "tier": 3,
+      "status": "PASSED",
+      "duration_ms": 0.83,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T3_CM_03",
+      "name": "DM Recipe -> AI Story (9:16) -> Preview -> Owner Rejection -> Publish Cancelled",
+      "tier": 3,
+      "status": "PASSED",
+      "duration_ms": 0.57,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T3_CM_04",
+      "name": "DM Movie -> Knowledge Ingestion -> Family Chat Query",
+      "tier": 3,
+      "status": "PASSED",
+      "duration_ms": 0.53,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T3_CM_05",
+      "name": "Non-Owner Slash Command Violation during Active Pipeline",
+      "tier": 3,
+      "status": "PASSED",
+      "duration_ms": 0.57,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T3_CM_06",
+      "name": "Google Cloud OAuth2 Token Expiry & Automatic Refresh Ingestion",
+      "tier": 3,
+      "status": "PASSED",
+      "duration_ms": 0.12,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T3_CM_07",
+      "name": "Instagram Graph API Transient 500 Error Retry & State Preservation",
+      "tier": 3,
+      "status": "PASSED",
+      "duration_ms": 0.69,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T3_CM_08",
+      "name": "Concurrent Family Chat Messaging during Background AI Task Worker",
+      "tier": 3,
+      "status": "PASSED",
+      "duration_ms": 0.65,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T3_CM_09",
+      "name": "Multi-Entity DM Ingestion (Book + Quote dual pipeline)",
+      "tier": 3,
+      "status": "PASSED",
+      "duration_ms": 0.55,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T3_CM_10",
+      "name": "Private 1-on-1 Direct Message Isolation from Public Family Channels",
+      "tier": 3,
+      "status": "PASSED",
+      "duration_ms": 0.61,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T4_SC_01",
+      "name": "Multi-User Family Onboarding & Channel Communication",
+      "tier": 4,
+      "status": "PASSED",
+      "duration_ms": 0.91,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T4_SC_02",
+      "name": "Multi-User Direct Messaging & History Cursor Pagination",
+      "tier": 4,
+      "status": "PASSED",
+      "duration_ms": 0.71,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T4_SC_03",
+      "name": "Real-Time Server-Sent Events (SSE) Stream Simulation",
+      "tier": 4,
+      "status": "PASSED",
+      "duration_ms": 0.00,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T4_SC_04",
+      "name": "Owner In-Chat Task Delegation Workflow (/task -> worker -> draft)",
+      "tier": 4,
+      "status": "PASSED",
+      "duration_ms": 0.59,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T4_SC_05",
+      "name": "Simultaneous Dual Draft Review (Feed Approved, Story Rejected)",
+      "tier": 4,
+      "status": "PASSED",
+      "duration_ms": 0.72,
+      "error": "",
+      "file": "",
+      "line": 0
+    },
+    {
+      "id": "T4_SC_06",
+      "name": "Full 24-Hour Business Day Lifecycle Simulation",
+      "tier": 4,
+      "status": "PASSED",
+      "duration_ms": 0.69,
+      "error": "",
+      "file": "",
+      "line": 0
+    }
+  ]
+}
