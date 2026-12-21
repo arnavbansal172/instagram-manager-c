@@ -2,13 +2,15 @@
 *.o
 *.a
 *.so
+build/
 bin/*
 !bin/.gitkeep
 
-# Testing and sanitizers
+# Testing, logs and sanitizers
 *.gcda
 *.gcno
 *.gcov
+*.log
 
 # Databases and runtime data
 data/*.db
@@ -22,4 +24,5 @@ data/media/*
 
 # Local environment secrets (keep .env.example tracked)
 .env
+hosts.yml
 config/google_service_account.json
